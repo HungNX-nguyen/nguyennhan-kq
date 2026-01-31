@@ -1,0 +1,114 @@
+{
+  "name": "Cặp phạm trù Nguyên nhân và Kết quả",
+  "children": [
+    {
+      "name": "Khái niệm",
+      "children": [
+        {
+          "name": "Nguyên nhân",
+          "children": [
+            { "name": "Sự tác động lẫn nhau giữa các mặt" },
+            { "name": "Gây ra biến đổi nhất định" }
+          ]
+        },
+        {
+          "name": "Kết quả",
+          "children": [{ "name": "Biến đổi xuất hiện do nguyên nhân" }]
+        },
+        {
+          "name": "Phân biệt khái niệm liên quan",
+          "children": [
+            { "name": "Nguyên cớ: Xảy ra trước nhưng không sinh ra kết quả" },
+            { "name": "Điều kiện: Yếu tố giúp nguyên nhân sinh ra kết quả" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mối quan hệ biện chứng",
+      "children": [
+        {
+          "name": "Tính khách quan tất yếu",
+          "children": [
+            { "name": "Nguyên nhân luôn có trước kết quả" },
+            { "name": "Mọi hiện tượng đều có nguyên nhân" }
+          ]
+        },
+        {
+          "name": "Số lượng nguyên nhân và kết quả",
+          "children": [
+            { "name": "Một kết quả do nhiều nguyên nhân" },
+            { "name": "Một nguyên nhân dẫn đến nhiều kết quả" }
+          ]
+        },
+        {
+          "name": "Sự chuyển hóa lẫn nhau",
+          "children": [
+            { "name": "Chuỗi mắt xích vô tận" },
+            { "name": "Kết quả này là nguyên nhân của kết quả tiếp theo" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ý nghĩa phương pháp luận",
+      "children": [
+        {
+          "name": "Trong nhận thức",
+          "children": [
+            { "name": "Muốn tìm nguyên nhân phải tìm sự kiện xảy ra trước" },
+            { "name": "Phân loại nguyên nhân: Chính, phụ, cơ bản" }
+          ]
+        },
+        {
+          "name": "Trong thực tiễn",
+          "children": [
+            { "name": "Muốn loại bỏ kết quả phải triệt tiêu nguyên nhân" },
+            { "name": "Thúc đẩy nguyên nhân tích cực" },
+            { "name": "Cân nhắc lựa chọn hành động để có kết quả tốt nhất" },
+            { "name": "Điều chỉnh nguyên nhân ban đầu để định hướng tương lai" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nội dung vận dụng",
+      "children": [
+        {
+          "name": "Ở FPT, điểm số/đầu ra không tự nhiên mà có",
+          "children": [
+            { "name": "Nguyên nhân như học đều, làm lab" },
+            { "name": "Ôn theo đề cương, đi học đủ." },
+            {
+              "name": "Những nguyên nhân “ẩn”",
+              "children": [
+                { "name": "Chọn sai cách học, thiếu ngủ, học dồn" },
+                { "name": "Tâm lý sợ môn… tạo ra kết quả xấu" }
+              ]
+            },
+            {
+              "name": "Muốn đổi kết quả -> truy đúng nguyên nhân, không chỉ nhìn hiện tượng"
+            }
+          ]
+        },
+        {
+          "name": "Câu hỏi vận dụng",
+          "children": [
+            {
+              "name": "Kết quả học tập hiện tại của bạn đang phản ánh những nguyên nhân nào?"
+            },
+            {
+              "name": "Có “nguyên nhân ẩn” nào bạn hay bỏ qua (ngủ, môi trường học)?"
+            },
+            {
+              "name": "Nếu được quay lại 2 tuần trước kỳ thi, bạn sẽ đổi 1 nguyên nhân nào để kéo kết quả?"
+            },
+            {
+              "name": "Bạn từng đổ lỗi cho “đề khó” (nguyên cớ) nhưng nguyên nhân thật là gì?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
